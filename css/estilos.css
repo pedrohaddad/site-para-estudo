@@ -1,0 +1,295 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    padding-top: 60px;
+    background-color: #000000;
+    color: white;
+}
+
+#inicio {
+    width: 100%;
+    height: 60px;
+    background-color: #000000;
+    padding-bottom: 0;
+    border-bottom: 0.9px solid;
+    border-color: rgb(153, 0, 255);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7);
+}
+
+.col-lg-1 {
+    float: left;
+    width: 8.33%;
+}
+
+.col-lg-2 {
+    float: left;
+    width: 16.66%;
+}
+
+.col-lg-3 {
+    float: left;
+    width: 25%;
+}
+
+.col-lg-4 {
+    float: left;
+    width: 33.33%;
+}
+
+.col-lg-5 {
+    float: left;
+    width: 41.66%;
+}
+
+.col-lg-6 {
+    float: left;
+    width: 50%;
+}
+
+.col-lg-7 {
+    float: left;
+    width: 58.33%;
+}
+
+.col-lg-8 {
+    float: left;
+    width: 66.66%;
+}
+
+.col-lg-9 {
+    float: left;
+    width: 75%;
+}
+
+.col-lg-10 {
+    float: left;
+    width: 83.33%;
+}
+
+.col-lg-11 {
+    float: left;
+    width: 91.66%;
+}
+
+.col-lg-12 {
+    float: left;
+    width: 100%;
+}
+
+
+.alinha-menu {
+    text-align: right;
+    padding-top: 15px;
+    margin-left: 63%;
+    /*como posso espassar os elementos "inicio     menu"*/
+}
+
+/*pedir para o fabricio explicar desta parte*/
+.btncabeça {
+    margin: 5px;
+    background-color: none;
+    text-align: none;
+    text-decoration: none;
+    color: rgba(112, 112, 112);
+    cursor: pointer;
+    transition: color 0.4s;
+    position: relative;
+}
+
+.txtinicio a:hover {
+    color: rgb(255, 255, 255)
+}
+
+.txtinicio a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background-color: rgb(153, 0, 255);
+    transition: width 0.5s ease;
+    bottom: -3px;
+}
+
+.txtinicio a:hover::after {
+    width: 100%;
+}
+
+/*ate esta parte, pois nao entendi esse efeito de linha quando passa o mouse*/
+.imgcentro {
+    height: 90vh;
+    min-height: 800px;
+    background: linear-gradient(rgba(0, 0, 0, 0.75)),
+        url(../imagens/img1.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    position: relative;
+    overflow: hidden;
+    border-bottom: 0.9px solid;
+    border-color: rgb(153, 0, 255);
+
+}
+
+.txtimagem1 {
+    font-size: 50px;
+    padding-bottom: 30px;
+
+}
+
+.txtimagem2 {
+    font-size: 20px;
+    padding-bottom: 50px;
+
+}
+
+/*pedir p/ fabricio explicar pois nao entendi algumas coisas nessas classes*/
+.hero-btn {
+    display: inline-block;
+    /*explicar*/
+    background: rgb(153, 0, 255);
+    color: #000000;
+    padding: 12px 40px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 18px;
+    border: 2px solid rgb(134, 0, 223);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7);
+    /*explicar*/
+    letter-spacing: 0.5px;
+    /*explicar*/
+    transition: all 0.3s ease;
+    cursor: pointer;
+    /*explicar*/
+}
+
+
+.hero-btn:hover {
+    /*explicar como funciona*/
+    background: rgb(153, 0, 255);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.9);
+    transform: translateY(-5%);
+    text-decoration: none;
+}
+
+/*perguntar para o fabricio como que diminue a distancia do menu para a letra*/
+
+#corpo {
+    height: 470px;
+    padding-top: 70px;
+}
+
+/*teste cartao*/
+.card {
+    display: inline-block;
+    width: 250px;
+    /* largura fixa do cartão */
+    margin: 15px;
+    /* espaço entre os cartões */
+    vertical-align: top;
+    /* alinha os cartões pelo topo */
+    background: #121212;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7);
+    transition: all 0.4s ease;
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    height: 350px;
+    font-size: 13px;
+    text-align: center;
+}
+
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.9);
+    border-color: rgba(212, 175, 55, 0.2);
+}
+
+.card-img {
+    height: 150px;
+    width: 100%;
+    object-fit: cover;
+    transition: all 0.4s ease;
+    border-bottom: 0.9px solid;
+    border-color: rgb(153, 0, 255); 
+}
+
+.card:hover .card-img {
+    transform: scale(1.05);
+}
+
+.card-content {
+    padding: 30px;
+}
+
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: #f8f5f0;
+    /* cor clara para o texto */
+    margin-bottom: 16px;
+}
+
+.card p {
+    color: #b8b2a5;
+    /* cinza bege */
+    margin-bottom: 20px;
+    line-height: 1.6;
+    font-family: 'Source Sans Pro', sans-serif;
+}
+
+.card-link {
+    display: inline-flex;
+    align-items: center;
+    color: #d4af37;
+    /* dourado */
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.4s ease;
+}
+
+.card-link i {
+    margin-left: 8px;
+    transition: all 0.4s ease;
+}
+
+.card-link:hover {
+    color: #e6c25d;
+    /* dourado mais claro no hover */
+}
+
+.card-link:hover i {
+    transform: translateX(5px);
+}
+
+/*jeito diferente de centralisar (vi no chat)*/
+.centralizado {
+    display: flex;
+    flex-wrap: wrap;
+    /* permite que quebrem de linha se faltar espaço */
+    justify-content: center;
+    /* centraliza horizontalmente */
+    align-items: center;
+    /* centraliza verticalmente (se quiser) */
+    gap: 100px;
+    /* espaço entre os cartões */
+}
+#final{
+    background-color:  rgba(153, 0, 255, 0.486);
+    height: 30px;
+    text-align: center;
+    padding-top: 10px;
+}
